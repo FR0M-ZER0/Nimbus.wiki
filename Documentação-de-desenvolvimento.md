@@ -215,6 +215,39 @@ Seguir este fluxo assegura qualidade no código, rastreabilidade no Jira e integ
 ---
 
 # 8 - Rotas
+## 8.1 - Documentação da API
+
+Toda a documentação oficial das rotas da API está disponível através do Swagger, acessível localmente durante o desenvolvimento.
+
+### Como acessar o Swagger
+
+Com o backend rodando, abra o navegador e acesse:
+
+```
+http://localhost:3001/docs/
+```
+
+Essa interface permite:
+
+* Visualizar todas as rotas disponíveis da API
+* Ver os métodos suportados (GET, POST, PUT, DELETE, etc.)
+* Conferir os parâmetros de entrada e saída
+* Enviar requisições de teste diretamente pelo navegador
+* Ver exemplos automáticos de payloads
+* Consultar descrições detalhadas de cada endpoint
+
+---
+
+## 8.2 - Atualização da Documentação
+
+Sempre que uma nova rota for criada ou modificada, certifique-se de atualizar a documentação do Swagger no backend, garantindo que:
+
+* Os modelos estejam corretos
+* Os parâmetros estejam documentados
+* Os retornos incluam todos os campos esperados
+* As descrições estejam claras e completas
+
+Manter essa documentação atualizada é essencial para que o frontend, o Q/A e outros desenvolvedores possam trabalhar de forma eficiente.
 
 ---
 
