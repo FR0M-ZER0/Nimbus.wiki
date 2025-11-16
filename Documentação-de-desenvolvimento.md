@@ -219,3 +219,26 @@ Seguir este fluxo assegura qualidade no código, rastreabilidade no Jira e integ
 ---
 
 # 9- backlog
+
+## 9.1 - Lista Prioritária de User Stories
+
+A tabela abaixo apresenta o backlog inicial do projeto, organizado por ranking, prioridade, descrição da user story, estimativa em pontos e sprint prevista.
+
+| Ranking | Prioridade | User Story                                                                                                                                                                                         | Estimativa | Sprint |
+| :-----: | :--------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------: | :----: |
+|    1    | 🔴 Alta    | Como Desenvolvedor, quero projetar e implementar um banco de dados (relacional/não-relacional) otimizado para receber e armazenar grandes volumes de IoT.                                          |      5     |    1   |
+|    2    | 🔴 Alta    | Como Administrador, quero cadastrar e gerenciar as estações meteorológicas, definindo sua localização (ex. Fatec) e sensores associados.                                                           |      8     |    1   |
+|    3    | 🔴 Alta    | Como Administrador, quero criar regras de alerta baseadas em limites dos parâmetros (ex: velocidade do vento > 60km/h) para identificar condições de risco.                                        |      8     |    1   |
+|    4    | 🔴 Alta    | Como Administrador, quero um sistema de controle de acesso com pelo menos dois níveis (administrador e público) para gerenciar as funcionalidades.                                                 |      5     |    1   |
+|    5    | 🔴 Alta    | Como Desenvolvedor, quero documentar a API de recepção de dados para facilitar a integração de futuras estações ou sistemas.                                                                       |      8     |    1   |
+|    6    | 🔴 Alta    | Como Sistema, quero ter um serviço para recepcionar, processar e armazenar os dados de sensores (vento, chuva, umidade, temperatura, pressão) enviados pelas estações.                             |     13     |    2   |
+|    7    | 🔴 Alta    | Como Desenvolvedor, quero configurar um pipeline de Integração Contínua (CI) para automatizar a compilação (build) e a execução dos testes a cada nova alteração no código.                        |      8     |    2   |
+|    8    | 🔴 Alta    | Como Desenvolvedor, quero configurar um pipeline de Entrega Contínua (CD) para automatizar o deploy da aplicação em um ambiente (ex: desenvolvimento) após a Integração Contínua ser bem-sucedida. |      8     |    2   |
+|    9    | 🔴 Alta    | Como Usuário, quero acessar um dashboard principal que exiba em tempo real as medições mais recentes de cada estação meteorológica.                                                                |      8     |    2   |
+|    10   | 🔴 Alta    | Como Usuário, quero visualizar um painel interativo (dashboard) com gráficos e estatísticas históricas dos dados coletados, permitindo filtrar por período e estação.                              |      8     |    2   |
+|    11   | 🔴 Alta    | Como Desenvolvedor, quero desenvolver o Datalogger para coletar os dados dos sensores e transmiti-los para o servidor.                                                                             |     13     |    3   |
+|    12   | 🔴 Alta    | Como Sistema, quero gerar notificações automáticas quando os dados recebidos de uma estação ultrapassarem os limites de alerta definidos.                                                          |      5     |    3   |
+|    13   | 🟠 Média   | Como Usuário, quero a capacidade de gerar pelo menos 3 relatórios distintos (ex: consolidados diários, picos de chuva) para análises aprofundadas.                                                 |      8     |    3   |
+|    14   | 🟠 Média   | Como Usuário, quero uma área educativa no portal que explique de forma simples o que cada parâmetro meteorológico significa.                                                                       |      5     |    3   |
+|    15   | 🟡 Baixa   | Como Usuário, quero que o sistema tenha uma interface responsiva (UX), que se adapte bem a diferentes tamanhos de tela, como celulares e computadores.                                             |      5     |    3   |
+
