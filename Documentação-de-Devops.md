@@ -15,38 +15,38 @@
 Teste |
 ---
 
-## 3. - Processo de cada membro da equipe
+# 3 - Processo de cada membro da equipe
 
-### 3.1 - Integração Contínua  
+## 3.1 - Integração Contínua  
 Responsável atual: João Suzuki  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
 
-### 3.2 - Testes de Integração  
+## 3.2 - Testes de Integração  
 Responsável atual: Pedro Prevides Campos  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
 
-### 3.3 - Requirements Tracking  
+## 3.3 - Requirements Tracking  
 Responsável atual: João Suzuki  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
 
-### 3.4 - Monitoramento  
+## 3.4 - Monitoramento  
 Responsável atual: João Vítor Góes  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
 
-### 3.5 - Testes Unitários  
+## 3.5 - Testes Unitários  
 Responsável atual: Avya Alex Cândido da Cunha  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
 
-### 3.6 - Continuous Delivery (CD)  
+## 3.6 - Continuous Delivery (CD)  
 Responsável atual: Davi Miguel Bento Marinho  
 *(Descrição do processo realizado pelo responsável)*
