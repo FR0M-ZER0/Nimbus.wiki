@@ -71,12 +71,15 @@ A implementação de testes de integração no projeto Nimbus é essencial para 
 
 ## 3.3 - Requirements Tracking  
 Responsável atual: João Suzuki  
-*(Descrição do processo realizado pelo responsável)*
+
+Utilizamos a ferramenta de gerenciamento de equipes ágil Jira juntamente com a integração do Github para realizar o rastreamento dos requisitos, das tasks, dos commits e das branches, de forma horizontal, sendo possível o rastreamento para trás ou para frente.
+
+O fluxo de visualização ocorre por ver a User Story e nela estará o requisito que deu origem à ela e as tasks que foram originidas a partir dessa User Story. Ao visualizar a task, é possível ver os commits, as branches e o pull request que estão relacionados à esta task.
 
 ---
 
 ## 3.4 - Monitoramento  
-Responsável atual: João Vítor Góes  
+Responsável atual:  
 *(Descrição do processo realizado pelo responsável)*
 
 ---
