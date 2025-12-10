@@ -39,6 +39,17 @@ Aqui estão descritos os padrões internos de desenvolvimento:
 
 ---
 
+### 🛡️ **Documentação de Qualidade (QA)**
+
+Nesta seção detalhamos nosso processo de garantia de qualidade automatizada:
+
+* **Manual de Governança:** Como garantimos que o código está seguro e limpo.
+* **Pipeline de CI:** O fluxo automático do GitHub Actions até o SonarQube Cloud.
+* **Quality Gate:** As métricas mínimas exigidas (Bugs, Segurança, Code Smells) para aprovação de código.
+* **Tutoriais:** Como interpretar o dashboard de qualidade e corrigir falhas.
+
+---
+
 ### 🚀 **Documentação de DevOps**
 
 Este guia resume:
